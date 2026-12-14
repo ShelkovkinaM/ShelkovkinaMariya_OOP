@@ -1,0 +1,20 @@
+{
+    "move_up": "Up",
+    "move_down": "Down",
+    "move_left": "Left",
+    "move_right": "Right",
+    "use_ability_1": "Q",
+    "use_ability_2": "W",
+    "use_ability_3": "E",
+    "use_ability_4": "R",
+    "use_item_1": "1",
+    "use_item_2": "2",
+    "use_item_3": "3",
+    "display_standart": "Z",
+    "display_robots": "X",
+    "display_walls": "C",
+    "display_statuses": "V",
+    "save_game": "L",
+    "load_game": "S",
+    "exit_to_menu": "Escape"
+}
