@@ -1,0 +1,207 @@
+{
+  "player_state": {
+    "health_points": 10,
+    "attack": 1,
+    "energy": 5,
+    "experience_points": 1,
+    "x_value": 0,
+    "y_value": 0,
+    "speed_value": 3,
+    "vision_value": 3
+  },
+  "levels": [
+    {
+      "field": {
+        "width": 5,
+        "height": 5,
+        "terrain": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      "factory": {
+        "x": 3,
+        "y": 3,
+        "spawn_period": 99
+      },
+      "player_spawn": {
+        "x": 0,
+        "y": 0
+      },
+      "robots": [
+        {
+          "health_points": 1,
+          "attack": 0,
+          "energy": 0,
+          "experience_points": 10,
+          "friendliness_value": false,
+          "x_value": 1,
+          "y_value": 0,
+          "speed_value": 1
+        }
+      ]
+    },
+    {
+      "field": {
+        "width": 6,
+        "height": 10,
+        "terrain": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "factory": {
+        "x": 4,
+        "y": 8,
+        "spawn_period": 5
+      },
+      "player_spawn": {
+        "x": 0,
+        "y": 0
+      },
+      "robots": [
+        {
+          "health_points": 5,
+          "attack": 1,
+          "energy": 5,
+          "experience_points": 5,
+          "friendliness_value": false,
+          "x_value": 5,
+          "y_value": 4,
+          "speed_value": 3
+        },
+        {
+          "health_points": 5,
+          "attack": 1,
+          "energy": 5,
+          "experience_points": 5,
+          "friendliness_value": false,
+          "x_value": 0,
+          "y_value": 5,
+          "speed_value": 1
+        },
+        {
+          "health_points": 5,
+          "attack": 1,
+          "energy": 5,
+          "experience_points": 1,
+          "friendliness_value": true,
+          "x_value": 4,
+          "y_value": 1,
+          "speed_value": 1
+        }
+      ]
+    }
+  ]
+}

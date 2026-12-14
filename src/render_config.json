@@ -1,0 +1,37 @@
+{
+    "player": {
+        "text": "@",
+        "font_color": "blue",
+        "bg_color": ""
+    },
+    "enemy": {
+        "text": "X",
+        "font_color": "red",
+        "bg_color": ""
+    },
+    "friend": {
+        "text": "O",
+        "font_color": "green",
+        "bg_color": ""
+    },
+    "wall": {
+        "text": "",
+        "font_color": "",
+        "bg_color": "black"
+    },
+    "factory": {
+        "text": "",
+        "font_color": "",
+        "bg_color": "purple"
+    },
+    "road_difficulty_1": {
+        "text": "",
+        "font_color": "",
+        "bg_color": "lightgreen"
+    },
+    "road_difficulty_2": {
+        "text": "",
+        "font_color": "",
+        "bg_color": "darkgreen"
+    }
+}
